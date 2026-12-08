@@ -2,7 +2,10 @@ name: Actualizar datos de mercado
 
 on:
   schedule:
-    - cron: '30 20 * * 1-5'  # Lunes a viernes a las 20:30 UTC (17:30 AR)
+    # Lunes a viernes a las 22:30 UTC (19:30 AR): después del cierre de Wall Street (16:00 ET)
+    # todo el año. Antes corría 20:30 UTC, que en el horario de invierno de EE. UU. (noviembre a
+    # marzo) cae antes del cierre y se perdían ruedas.
+    - cron: '30 22 * * 1-5'
   workflow_dispatch:          # También permite correrlo manualmente desde GitHub
 
 jobs:
