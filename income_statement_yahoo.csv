@@ -679,7 +679,7 @@ Period,Metric,Value,Ticker,Frequency
 2024-08-31,Operating Income,1304000000.0,MU,annual
 2024-08-31,Total Revenue,25111000000.0,MU,annual
 2025-08-31,Basic EPS,7.65,MU,annual
-2025-08-31,Basic EPS,2.86,MU,quarterly
+2025-08-31,Basic EPS,,MU,quarterly
 2025-08-31,Cost Of Revenue,22505000000.0,MU,annual
 2025-08-31,Cost Of Revenue,6261000000.0,MU,quarterly
 2025-08-31,Gross Profit,14873000000.0,MU,annual
@@ -691,7 +691,7 @@ Period,Metric,Value,Ticker,Frequency
 2025-08-31,Operating Income,9770000000.0,MU,annual
 2025-08-31,Operating Income,3693000000.0,MU,quarterly
 2025-08-31,Total Revenue,37378000000.0,MU,annual
-2025-08-31,Total Revenue,11315000000.0,MU,quarterly
+2025-08-31,Total Revenue,,MU,quarterly
 2025-11-30,Basic EPS,4.66,MU,quarterly
 2025-11-30,Cost Of Revenue,5997000000.0,MU,quarterly
 2025-11-30,Gross Profit,7646000000.0,MU,quarterly
@@ -727,6 +727,13 @@ Period,Metric,Value,Ticker,Frequency
 2026-08-31,Operating Income,43751000000.0,MU,quarterly
 2026-08-31,Total Revenue,133188000000.0,MU,annual
 2026-08-31,Total Revenue,54229000000.0,MU,quarterly
+2026-11-30,Basic EPS,41.64,MU,quarterly
+2026-11-30,Cost Of Revenue,,MU,quarterly
+2026-11-30,Gross Profit,,MU,quarterly
+2026-11-30,Net Income,,MU,quarterly
+2026-11-30,Operating Expense,,MU,quarterly
+2026-11-30,Operating Income,,MU,quarterly
+2026-11-30,Total Revenue,63613000000.0,MU,quarterly
 2022-01-31,Basic EPS,,NVDA,annual
 2022-01-31,Cost Of Revenue,,NVDA,annual
 2022-01-31,Gross Profit,,NVDA,annual
