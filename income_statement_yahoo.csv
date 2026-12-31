@@ -132,13 +132,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,243696000.0,ALAB,quarterly
 2026-09-30,Operating Income,179056000.0,ALAB,quarterly
 2026-09-30,Total Revenue,584899000.0,ALAB,quarterly
-2021-12-31,Basic EPS,,AMD,annual
-2021-12-31,Cost Of Revenue,,AMD,annual
-2021-12-31,Gross Profit,,AMD,annual
-2021-12-31,Net Income,,AMD,annual
-2021-12-31,Operating Expense,,AMD,annual
-2021-12-31,Operating Income,,AMD,annual
-2021-12-31,Total Revenue,,AMD,annual
 2022-12-31,Basic EPS,0.85,AMD,annual
 2022-12-31,Cost Of Revenue,12998000000.0,AMD,annual
 2022-12-31,Gross Profit,10603000000.0,AMD,annual
@@ -293,13 +286,6 @@ Period,Metric,Value,Ticker,Frequency
 2024-12-31,Operating Expense,91322000000.0,GOOGL,annual
 2024-12-31,Operating Income,112390000000.0,GOOGL,annual
 2024-12-31,Total Revenue,350018000000.0,GOOGL,annual
-2025-03-31,Basic EPS,,GOOGL,quarterly
-2025-03-31,Cost Of Revenue,,GOOGL,quarterly
-2025-03-31,Gross Profit,,GOOGL,quarterly
-2025-03-31,Net Income,,GOOGL,quarterly
-2025-03-31,Operating Expense,,GOOGL,quarterly
-2025-03-31,Operating Income,,GOOGL,quarterly
-2025-03-31,Total Revenue,,GOOGL,quarterly
 2025-06-30,Basic EPS,,GOOGL,quarterly
 2025-06-30,Cost Of Revenue,,GOOGL,quarterly
 2025-06-30,Gross Profit,,GOOGL,quarterly
@@ -349,13 +335,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,35582000000.0,GOOGL,quarterly
 2026-09-30,Operating Income,40576000000.0,GOOGL,quarterly
 2026-09-30,Total Revenue,127577000000.0,GOOGL,quarterly
-2021-12-31,Basic EPS,,INTC,annual
-2021-12-31,Cost Of Revenue,,INTC,annual
-2021-12-31,Gross Profit,,INTC,annual
-2021-12-31,Net Income,,INTC,annual
-2021-12-31,Operating Expense,,INTC,annual
-2021-12-31,Operating Income,,INTC,annual
-2021-12-31,Total Revenue,,INTC,annual
 2022-12-31,Basic EPS,1.95,INTC,annual
 2022-12-31,Cost Of Revenue,36188000000.0,INTC,annual
 2022-12-31,Gross Profit,26866000000.0,INTC,annual
@@ -426,13 +405,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,4520000000.0,INTC,quarterly
 2026-09-30,Operating Income,2576000000.0,INTC,quarterly
 2026-09-30,Total Revenue,16513000000.0,INTC,quarterly
-2021-12-31,Basic EPS,,META,annual
-2021-12-31,Cost Of Revenue,,META,annual
-2021-12-31,Gross Profit,,META,annual
-2021-12-31,Net Income,,META,annual
-2021-12-31,Operating Expense,,META,annual
-2021-12-31,Operating Income,,META,annual
-2021-12-31,Total Revenue,,META,annual
 2022-12-31,Basic EPS,8.629992,META,annual
 2022-12-31,Cost Of Revenue,25249000000.0,META,annual
 2022-12-31,Gross Profit,91360000000.0,META,annual
@@ -454,13 +426,6 @@ Period,Metric,Value,Ticker,Frequency
 2024-12-31,Operating Expense,64960000000.0,META,annual
 2024-12-31,Operating Income,69380000000.0,META,annual
 2024-12-31,Total Revenue,164501000000.0,META,annual
-2025-03-31,Basic EPS,,META,quarterly
-2025-03-31,Cost Of Revenue,,META,quarterly
-2025-03-31,Gross Profit,,META,quarterly
-2025-03-31,Net Income,,META,quarterly
-2025-03-31,Operating Expense,,META,quarterly
-2025-03-31,Operating Income,,META,quarterly
-2025-03-31,Total Revenue,,META,quarterly
 2025-06-30,Basic EPS,,META,quarterly
 2025-06-30,Cost Of Revenue,,META,quarterly
 2025-06-30,Gross Profit,,META,quarterly
@@ -573,13 +538,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,16644000000.0,MSFT,quarterly
 2026-09-30,Operating Income,45915000000.0,MSFT,quarterly
 2026-09-30,Total Revenue,92279000000.0,MSFT,quarterly
-2021-12-31,Basic EPS,,MSTR,annual
-2021-12-31,Cost Of Revenue,,MSTR,annual
-2021-12-31,Gross Profit,,MSTR,annual
-2021-12-31,Net Income,,MSTR,annual
-2021-12-31,Operating Expense,,MSTR,annual
-2021-12-31,Operating Income,,MSTR,annual
-2021-12-31,Total Revenue,,MSTR,annual
 2022-12-31,Basic EPS,-12.98,MSTR,annual
 2022-12-31,Cost Of Revenue,102989000.0,MSTR,annual
 2022-12-31,Gross Profit,396275000.0,MSTR,annual
@@ -601,13 +559,6 @@ Period,Metric,Value,Ticker,Frequency
 2024-12-31,Operating Expense,397104000.0,MSTR,annual
 2024-12-31,Operating Income,-63116000.0,MSTR,annual
 2024-12-31,Total Revenue,463456000.0,MSTR,annual
-2025-03-31,Basic EPS,,MSTR,quarterly
-2025-03-31,Cost Of Revenue,,MSTR,quarterly
-2025-03-31,Gross Profit,,MSTR,quarterly
-2025-03-31,Net Income,,MSTR,quarterly
-2025-03-31,Operating Expense,,MSTR,quarterly
-2025-03-31,Operating Income,,MSTR,quarterly
-2025-03-31,Total Revenue,,MSTR,quarterly
 2025-06-30,Basic EPS,,MSTR,quarterly
 2025-06-30,Cost Of Revenue,,MSTR,quarterly
 2025-06-30,Gross Profit,,MSTR,quarterly
@@ -888,13 +839,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-11-30,Operating Expense,,ORCL,quarterly
 2026-11-30,Operating Income,,ORCL,quarterly
 2026-11-30,Total Revenue,22089000000.0,ORCL,quarterly
-2021-12-31,Basic EPS,,PEP,annual
-2021-12-31,Cost Of Revenue,,PEP,annual
-2021-12-31,Gross Profit,,PEP,annual
-2021-12-31,Net Income,,PEP,annual
-2021-12-31,Operating Expense,,PEP,annual
-2021-12-31,Operating Income,,PEP,annual
-2021-12-31,Total Revenue,,PEP,annual
 2022-12-31,Basic EPS,6.45,PEP,annual
 2022-12-31,Cost Of Revenue,40576000000.0,PEP,annual
 2022-12-31,Gross Profit,45816000000.0,PEP,annual
@@ -965,13 +909,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,9494000000.0,PEP,quarterly
 2026-09-30,Operating Income,4260000000.0,PEP,quarterly
 2026-09-30,Total Revenue,25274000000.0,PEP,quarterly
-2021-12-31,Basic EPS,,PLTR,annual
-2021-12-31,Cost Of Revenue,,PLTR,annual
-2021-12-31,Gross Profit,,PLTR,annual
-2021-12-31,Net Income,,PLTR,annual
-2021-12-31,Operating Expense,,PLTR,annual
-2021-12-31,Operating Income,,PLTR,annual
-2021-12-31,Total Revenue,,PLTR,annual
 2022-12-31,Basic EPS,-0.180268,PLTR,annual
 2022-12-31,Cost Of Revenue,408549000.0,PLTR,annual
 2022-12-31,Gross Profit,1497322000.0,PLTR,annual
@@ -1056,13 +993,6 @@ Period,Metric,Value,Ticker,Frequency
 2024-09-30,Operating Expense,11831000000.0,QCOM,annual
 2024-09-30,Operating Income,10071000000.0,QCOM,annual
 2024-09-30,Total Revenue,38962000000.0,QCOM,annual
-2025-03-31,Basic EPS,,QCOM,quarterly
-2025-03-31,Cost Of Revenue,,QCOM,quarterly
-2025-03-31,Gross Profit,,QCOM,quarterly
-2025-03-31,Net Income,,QCOM,quarterly
-2025-03-31,Operating Expense,,QCOM,quarterly
-2025-03-31,Operating Income,,QCOM,quarterly
-2025-03-31,Total Revenue,,QCOM,quarterly
 2025-06-30,Basic EPS,,QCOM,quarterly
 2025-06-30,Cost Of Revenue,,QCOM,quarterly
 2025-06-30,Gross Profit,,QCOM,quarterly
@@ -1182,13 +1112,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,557584000.0,RDDT,quarterly
 2026-09-30,Operating Income,261586000.0,RDDT,quarterly
 2026-09-30,Total Revenue,894957000.0,RDDT,quarterly
-2021-12-31,Basic EPS,,TSLA,annual
-2021-12-31,Cost Of Revenue,,TSLA,annual
-2021-12-31,Gross Profit,,TSLA,annual
-2021-12-31,Net Income,,TSLA,annual
-2021-12-31,Operating Expense,,TSLA,annual
-2021-12-31,Operating Income,,TSLA,annual
-2021-12-31,Total Revenue,,TSLA,annual
 2022-12-31,Basic EPS,4.02,TSLA,annual
 2022-12-31,Cost Of Revenue,60609000000.0,TSLA,annual
 2022-12-31,Gross Profit,20853000000.0,TSLA,annual
@@ -1210,13 +1133,6 @@ Period,Metric,Value,Ticker,Frequency
 2024-12-31,Operating Expense,9690000000.0,TSLA,annual
 2024-12-31,Operating Income,7760000000.0,TSLA,annual
 2024-12-31,Total Revenue,97690000000.0,TSLA,annual
-2025-03-31,Basic EPS,,TSLA,quarterly
-2025-03-31,Cost Of Revenue,,TSLA,quarterly
-2025-03-31,Gross Profit,,TSLA,quarterly
-2025-03-31,Net Income,,TSLA,quarterly
-2025-03-31,Operating Expense,,TSLA,quarterly
-2025-03-31,Operating Income,,TSLA,quarterly
-2025-03-31,Total Revenue,,TSLA,quarterly
 2025-06-30,Basic EPS,,TSLA,quarterly
 2025-06-30,Cost Of Revenue,,TSLA,quarterly
 2025-06-30,Gross Profit,,TSLA,quarterly
@@ -1266,13 +1182,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,4776000000.0,TSLA,quarterly
 2026-09-30,Operating Income,718000000.0,TSLA,quarterly
 2026-09-30,Total Revenue,28046000000.0,TSLA,quarterly
-2021-12-31,Basic EPS,,TSM,annual
-2021-12-31,Cost Of Revenue,,TSM,annual
-2021-12-31,Gross Profit,,TSM,annual
-2021-12-31,Net Income,,TSM,annual
-2021-12-31,Operating Expense,,TSM,annual
-2021-12-31,Operating Income,,TSM,annual
-2021-12-31,Total Revenue,,TSM,annual
 2022-12-31,Basic EPS,191.45,TSM,annual
 2022-12-31,Cost Of Revenue,915536500000.0,TSM,annual
 2022-12-31,Gross Profit,1348354800000.0,TSM,annual
@@ -1343,13 +1252,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,115946839000.0,TSM,quarterly
 2026-09-30,Operating Income,876431811000.0,TSM,quarterly
 2026-09-30,Total Revenue,1494243284000.0,TSM,quarterly
-2021-12-31,Basic EPS,,UNH,annual
-2021-12-31,Cost Of Revenue,,UNH,annual
-2021-12-31,Gross Profit,,UNH,annual
-2021-12-31,Net Income,,UNH,annual
-2021-12-31,Operating Expense,,UNH,annual
-2021-12-31,Operating Income,,UNH,annual
-2021-12-31,Total Revenue,,UNH,annual
 2022-12-31,Basic EPS,21.47,UNH,annual
 2022-12-31,Cost Of Revenue,244545000000.0,UNH,annual
 2022-12-31,Gross Profit,79617000000.0,UNH,annual
@@ -1413,13 +1315,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,15442000000.0,UNH,quarterly
 2026-09-30,Operating Income,6563000000.0,UNH,quarterly
 2026-09-30,Total Revenue,112694000000.0,UNH,quarterly
-2021-12-31,Basic EPS,,VIST,annual
-2021-12-31,Cost Of Revenue,,VIST,annual
-2021-12-31,Gross Profit,,VIST,annual
-2021-12-31,Net Income,,VIST,annual
-2021-12-31,Operating Expense,,VIST,annual
-2021-12-31,Operating Income,,VIST,annual
-2021-12-31,Total Revenue,,VIST,annual
 2022-12-31,Basic EPS,3.068,VIST,annual
 2022-12-31,Cost Of Revenue,557424000.0,VIST,annual
 2022-12-31,Gross Profit,630236000.0,VIST,annual
@@ -1441,13 +1336,6 @@ Period,Metric,Value,Ticker,Frequency
 2024-12-31,Operating Expense,196560000.0,VIST,annual
 2024-12-31,Operating Income,621183000.0,VIST,annual
 2024-12-31,Total Revenue,1647768000.0,VIST,annual
-2025-03-31,Basic EPS,,VIST,quarterly
-2025-03-31,Cost Of Revenue,,VIST,quarterly
-2025-03-31,Gross Profit,,VIST,quarterly
-2025-03-31,Net Income,,VIST,quarterly
-2025-03-31,Operating Expense,,VIST,quarterly
-2025-03-31,Operating Income,,VIST,quarterly
-2025-03-31,Total Revenue,,VIST,quarterly
 2025-06-30,Basic EPS,,VIST,quarterly
 2025-06-30,Cost Of Revenue,,VIST,quarterly
 2025-06-30,Gross Profit,,VIST,quarterly
@@ -1497,13 +1385,6 @@ Period,Metric,Value,Ticker,Frequency
 2026-09-30,Operating Expense,141035000.0,VIST,quarterly
 2026-09-30,Operating Income,567970000.0,VIST,quarterly
 2026-09-30,Total Revenue,1294970000.0,VIST,quarterly
-2021-12-31,Basic EPS,,YPF,annual
-2021-12-31,Cost Of Revenue,,YPF,annual
-2021-12-31,Gross Profit,,YPF,annual
-2021-12-31,Net Income,,YPF,annual
-2021-12-31,Operating Expense,,YPF,annual
-2021-12-31,Operating Income,,YPF,annual
-2021-12-31,Total Revenue,,YPF,annual
 2022-12-31,Basic EPS,5.67,YPF,annual
 2022-12-31,Cost Of Revenue,13684000000.0,YPF,annual
 2022-12-31,Gross Profit,4753000000.0,YPF,annual
@@ -1525,13 +1406,6 @@ Period,Metric,Value,Ticker,Frequency
 2024-12-31,Operating Expense,3228000000.0,YPF,annual
 2024-12-31,Operating Income,1986000000.0,YPF,annual
 2024-12-31,Total Revenue,19293000000.0,YPF,annual
-2025-03-31,Basic EPS,,YPF,quarterly
-2025-03-31,Cost Of Revenue,,YPF,quarterly
-2025-03-31,Gross Profit,,YPF,quarterly
-2025-03-31,Net Income,,YPF,quarterly
-2025-03-31,Operating Expense,,YPF,quarterly
-2025-03-31,Operating Income,,YPF,quarterly
-2025-03-31,Total Revenue,,YPF,quarterly
 2025-06-30,Basic EPS,,YPF,quarterly
 2025-06-30,Cost Of Revenue,,YPF,quarterly
 2025-06-30,Gross Profit,,YPF,quarterly
